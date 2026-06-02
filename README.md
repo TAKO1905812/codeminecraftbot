@@ -1,0 +1,2 @@
+# codeminecraftbot
+afkbot
